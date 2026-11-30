@@ -1,0 +1,352 @@
+{
+ "medido_desde_utc": "2026-11-30T12:07:16+00:00",
+ "medido_hasta_utc": "2026-11-30T12:22:11+00:00",
+ "sondeos": 9,
+ "cada_s": 120,
+ "huecos": [],
+ "fijas": {
+  "intervalo_min": {
+   "n": 8,
+   "min": 15.0,
+   "p10": 15.0,
+   "mediana": 15.0,
+   "p90": 15.0,
+   "max": 15.0
+  },
+  "retraso_toma_subida_min": {
+   "n": 22,
+   "min": -8.8,
+   "p10": 3.6,
+   "mediana": 8.85,
+   "p90": 29.1,
+   "max": 34.5
+  },
+  "subidas_por_hora_madrid": {
+   "13": 22
+  },
+  "tomas_por_hora_madrid": {
+   "12": 13,
+   "13": 9
+  },
+  "camaras_por_lote": {
+   "8": 1,
+   "14": 1
+  },
+  "por_camara": {
+   "Orri": {
+    "cambios": 2,
+    "intervalo_min": {
+     "n": 1,
+     "min": 15.0,
+     "p10": 15.0,
+     "mediana": 15.0,
+     "p90": 15.0,
+     "max": 15.0
+    },
+    "retraso_toma_subida_min": {
+     "n": 2,
+     "min": 9.1,
+     "p10": 9.1,
+     "mediana": 10.0,
+     "p90": 10.9,
+     "max": 10.9
+    }
+   },
+   "Superior TSD Blanhiblar": {
+    "cambios": 2,
+    "intervalo_min": {
+     "n": 1,
+     "min": 15.0,
+     "p10": 15.0,
+     "mediana": 15.0,
+     "p90": 15.0,
+     "max": 15.0
+    },
+    "retraso_toma_subida_min": {
+     "n": 2,
+     "min": 3.6,
+     "p10": 3.6,
+     "mediana": 16.35,
+     "p90": 29.1,
+     "max": 29.1
+    }
+   },
+   "Dossau y Clòt der Os": {
+    "cambios": 1,
+    "intervalo_min": {},
+    "retraso_toma_subida_min": {
+     "n": 1,
+     "min": 23.1,
+     "p10": 23.1,
+     "mediana": 23.1,
+     "p90": 23.1,
+     "max": 23.1
+    }
+   },
+   "Snowpark Era Marmòta": {
+    "cambios": 1,
+    "intervalo_min": {},
+    "retraso_toma_subida_min": {
+     "n": 1,
+     "min": -8.8,
+     "p10": -8.8,
+     "mediana": -8.8,
+     "p90": -8.8,
+     "max": -8.8
+    }
+   },
+   "Superior Saumet": {
+    "cambios": 1,
+    "intervalo_min": {},
+    "retraso_toma_subida_min": {
+     "n": 1,
+     "min": 0.8,
+     "p10": 0.8,
+     "mediana": 0.8,
+     "p90": 0.8,
+     "max": 0.8
+    }
+   },
+   "Saumet 2": {
+    "cambios": 1,
+    "intervalo_min": {},
+    "retraso_toma_subida_min": {
+     "n": 1,
+     "min": 14.0,
+     "p10": 14.0,
+     "mediana": 14.0,
+     "p90": 14.0,
+     "max": 14.0
+    }
+   },
+   "Superior TSD Mirador": {
+    "cambios": 2,
+    "intervalo_min": {
+     "n": 1,
+     "min": 15.0,
+     "p10": 15.0,
+     "mediana": 15.0,
+     "p90": 15.0,
+     "max": 15.0
+    },
+    "retraso_toma_subida_min": {
+     "n": 2,
+     "min": 13.9,
+     "p10": 13.9,
+     "mediana": 22.15,
+     "p90": 30.4,
+     "max": 30.4
+    }
+   },
+   "Baqueira 1500": {
+    "cambios": 2,
+    "intervalo_min": {
+     "n": 1,
+     "min": 15.0,
+     "p10": 15.0,
+     "mediana": 15.0,
+     "p90": 15.0,
+     "max": 15.0
+    },
+    "retraso_toma_subida_min": {
+     "n": 2,
+     "min": 8.6,
+     "p10": 8.6,
+     "mediana": 17.25,
+     "p90": 25.9,
+     "max": 25.9
+    }
+   },
+   "Superior TSD Jorge Jordana": {
+    "cambios": 1,
+    "intervalo_min": {},
+    "retraso_toma_subida_min": {
+     "n": 1,
+     "min": 7.4,
+     "p10": 7.4,
+     "mediana": 7.4,
+     "p90": 7.4,
+     "max": 7.4
+    }
+   },
+   "Baqueira 1800": {
+    "cambios": 2,
+    "intervalo_min": {
+     "n": 1,
+     "min": 15.0,
+     "p10": 15.0,
+     "mediana": 15.0,
+     "p90": 15.0,
+     "max": 15.0
+    },
+    "retraso_toma_subida_min": {
+     "n": 2,
+     "min": 13.6,
+     "p10": 13.6,
+     "mediana": 24.05,
+     "p90": 34.5,
+     "max": 34.5
+    }
+   },
+   "Bonaigua 2070": {
+    "cambios": 2,
+    "intervalo_min": {
+     "n": 1,
+     "min": 15.0,
+     "p10": 15.0,
+     "mediana": 15.0,
+     "p90": 15.0,
+     "max": 15.0
+    },
+    "retraso_toma_subida_min": {
+     "n": 2,
+     "min": 3.9,
+     "p10": 3.9,
+     "mediana": 4.3,
+     "p90": 4.7,
+     "max": 4.7
+    }
+   },
+   "Superior TSD Teso dera Mina": {
+    "cambios": 1,
+    "intervalo_min": {},
+    "retraso_toma_subida_min": {
+     "n": 1,
+     "min": 18.0,
+     "p10": 18.0,
+     "mediana": 18.0,
+     "p90": 18.0,
+     "max": 18.0
+    }
+   },
+   "TS Cap del Port": {
+    "cambios": 2,
+    "intervalo_min": {
+     "n": 1,
+     "min": 15.0,
+     "p10": 15.0,
+     "mediana": 15.0,
+     "p90": 15.0,
+     "max": 15.0
+    },
+    "retraso_toma_subida_min": {
+     "n": 2,
+     "min": 5.0,
+     "p10": 5.0,
+     "mediana": 5.4,
+     "p90": 5.8,
+     "max": 5.8
+    }
+   },
+   "Bonaigua 2000": {
+    "cambios": 2,
+    "intervalo_min": {
+     "n": 1,
+     "min": 15.0,
+     "p10": 15.0,
+     "mediana": 15.0,
+     "p90": 15.0,
+     "max": 15.0
+    },
+    "retraso_toma_subida_min": {
+     "n": 2,
+     "min": 4.1,
+     "p10": 4.1,
+     "mediana": 4.5,
+     "p90": 4.9,
+     "max": 4.9
+    }
+   }
+  }
+ },
+ "panoramicas": {
+  "Blanhiblar": {
+   "tomas": 2,
+   "intervalo_min": {
+    "n": 1,
+    "min": 10.0,
+    "p10": 10.0,
+    "mediana": 10.0,
+    "p90": 10.0,
+    "max": 10.0
+   },
+   "toma_a_visto_min": {
+    "n": 2,
+    "min": 5.3,
+    "p10": 5.3,
+    "mediana": 6.3,
+    "p90": 7.3,
+    "max": 7.3
+   },
+   "tomas_por_hora_madrid": {
+    "13": 2
+   }
+  },
+  "El Bosque": {
+   "tomas": 3,
+   "intervalo_min": {
+    "n": 2,
+    "min": 10.0,
+    "p10": 10.0,
+    "mediana": 10.0,
+    "p90": 10.0,
+    "max": 10.0
+   },
+   "toma_a_visto_min": {
+    "n": 3,
+    "min": 1.3,
+    "p10": 1.3,
+    "mediana": 2.2,
+    "p90": 7.3,
+    "max": 7.3
+   },
+   "tomas_por_hora_madrid": {
+    "13": 3
+   }
+  },
+  "Teso dera Mina": {
+   "tomas": 2,
+   "intervalo_min": {
+    "n": 1,
+    "min": 10.0,
+    "p10": 10.0,
+    "mediana": 10.0,
+    "p90": 10.0,
+    "max": 10.0
+   },
+   "toma_a_visto_min": {
+    "n": 2,
+    "min": 3.3,
+    "p10": 3.3,
+    "mediana": 5.3,
+    "p90": 7.3,
+    "max": 7.3
+   },
+   "tomas_por_hora_madrid": {
+    "13": 2
+   }
+  },
+  "Bonaigua": {
+   "tomas": 2,
+   "intervalo_min": {
+    "n": 1,
+    "min": 10.0,
+    "p10": 10.0,
+    "mediana": 10.0,
+    "p90": 10.0,
+    "max": 10.0
+   },
+   "toma_a_visto_min": {
+    "n": 2,
+    "min": 5.3,
+    "p10": 5.3,
+    "mediana": 6.3,
+    "p90": 7.3,
+    "max": 7.3
+   },
+   "tomas_por_hora_madrid": {
+    "13": 2
+   }
+  }
+ }
+}
