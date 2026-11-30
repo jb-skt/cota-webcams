@@ -1,0 +1,63 @@
+# Mide el ritmo de las webcams de Baqueira hasta FIN, sin un ordenador
+# encendido. Un trabajo mide unas 5 h 45 min (el máximo de GitHub son 6 h),
+# guarda los datos con un commit y lanza el siguiente con workflow_dispatch.
+# No se usa el cron para medir: llega con horas de retraso. El cron de cada
+# hora es sólo de reserva: si la cadena se rompe, la vuelve a arrancar
+# (con concurrency nunca hay dos midiendo a la vez).
+name: Mide
+
+on:
+  workflow_dispatch:
+    inputs:
+      minutos:
+        description: "Minutos que mide este trabajo"
+        default: "345"
+  schedule:
+    - cron: "17 * * * *"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: mide
+  cancel-in-progress: false
+
+env:
+  FIN: "2026-12-07T12:07:00+00:00"   # 13:07 en Madrid
+
+jobs:
+  mide:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: ¿Queda medición?
+        id: queda
+        run: |
+          if [ "$(date -u +%s)" -lt "$(date -u -d "$FIN" +%s)" ]; then echo "si=1" >> "$GITHUB_OUTPUT"; fi
+
+      - uses: actions/checkout@v4
+        if: steps.queda.outputs.si
+
+      - name: Mide
+        if: steps.queda.outputs.si
+        run: python3 ritmo.py sondea --minutos "${{ inputs.minutos || '345' }}" --hasta "$FIN"
+
+      - name: Guarda los datos
+        if: always() && steps.queda.outputs.si
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 ritmo.py analiza --guarda > /dev/null || true
+          git add datos
+          git commit -q -m "Datos hasta $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+
+      - name: Lanza el siguiente
+        if: always() && steps.queda.outputs.si
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(date -u +%s)" -lt "$(date -u -d "$FIN" +%s)" ]; then
+            gh workflow run mide.yml --repo "${{ github.repository }}"
+          fi
