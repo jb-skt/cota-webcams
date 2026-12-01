@@ -1,12 +1,12 @@
 {
  "medido_desde_utc": "2026-11-30T12:07:16+00:00",
- "medido_hasta_utc": "2026-12-01T17:13:04+00:00",
- "sondeos": 876,
+ "medido_hasta_utc": "2026-12-01T22:59:20+00:00",
+ "sondeos": 1049,
  "cada_s": 120,
  "huecos": [],
  "fijas": {
   "intervalo_min": {
-   "n": 1005,
+   "n": 1204,
    "min": 14.9,
    "p10": 15.0,
    "mediana": 15.0,
@@ -14,7 +14,7 @@
    "max": 45.1
   },
   "retraso_toma_subida_min": {
-   "n": 1019,
+   "n": 1218,
    "min": -10.6,
    "p10": 0.9,
    "mediana": 5.4,
@@ -40,12 +40,12 @@
    "15": 69,
    "16": 74,
    "17": 67,
-   "18": 42,
-   "19": 36,
-   "20": 34,
-   "21": 35,
-   "22": 32,
-   "23": 36
+   "18": 69,
+   "19": 69,
+   "20": 69,
+   "21": 69,
+   "22": 66,
+   "23": 72
   },
   "tomas_por_hora_madrid": {
    "0": 30,
@@ -66,29 +66,29 @@
    "15": 69,
    "16": 69,
    "17": 70,
-   "18": 33,
-   "19": 34,
-   "20": 38,
-   "21": 32,
-   "22": 36,
-   "23": 36
+   "18": 69,
+   "19": 67,
+   "20": 74,
+   "21": 64,
+   "22": 71,
+   "23": 63
   },
   "camaras_por_lote": {
    "5": 2,
-   "6": 9,
-   "7": 17,
-   "8": 26,
-   "9": 29,
-   "10": 16,
-   "11": 11,
-   "12": 6,
+   "6": 13,
+   "7": 19,
+   "8": 30,
+   "9": 34,
+   "10": 21,
+   "11": 13,
+   "12": 7,
    "14": 1
   },
   "por_camara": {
    "Orri": {
-    "cambios": 117,
+    "cambios": 140,
     "intervalo_min": {
-     "n": 116,
+     "n": 139,
      "min": 14.9,
      "p10": 15.0,
      "mediana": 15.0,
@@ -96,18 +96,18 @@
      "max": 15.1
     },
     "retraso_toma_subida_min": {
-     "n": 117,
+     "n": 140,
      "min": 0.4,
      "p10": 1.4,
-     "mediana": 6.7,
-     "p90": 12.2,
+     "mediana": 6.85,
+     "p90": 12.4,
      "max": 13.3
     }
    },
    "Superior TSD Blanhiblar": {
-    "cambios": 43,
+    "cambios": 52,
     "intervalo_min": {
-     "n": 42,
+     "n": 51,
      "min": 15.0,
      "p10": 30.0,
      "mediana": 45.0,
@@ -115,18 +115,18 @@
      "max": 45.0
     },
     "retraso_toma_subida_min": {
-     "n": 43,
-     "min": -1.1,
+     "n": 52,
+     "min": -1.4,
      "p10": 0.0,
-     "mediana": 6.0,
+     "mediana": 5.95,
      "p90": 12.3,
      "max": 29.1
     }
    },
    "Dossau y Clòt der Os": {
-    "cambios": 43,
+    "cambios": 51,
     "intervalo_min": {
-     "n": 42,
+     "n": 50,
      "min": 30.0,
      "p10": 30.0,
      "mediana": 45.0,
@@ -134,18 +134,18 @@
      "max": 45.0
     },
     "retraso_toma_subida_min": {
-     "n": 43,
+     "n": 51,
      "min": -1.4,
-     "p10": -0.2,
-     "mediana": 5.7,
+     "p10": -0.1,
+     "mediana": 6.1,
      "p90": 12.2,
      "max": 23.1
     }
    },
    "Snowpark Era Marmòta": {
-    "cambios": 49,
+    "cambios": 58,
     "intervalo_min": {
-     "n": 48,
+     "n": 57,
      "min": 30.0,
      "p10": 30.0,
      "mediana": 30.0,
@@ -153,56 +153,56 @@
      "max": 45.0
     },
     "retraso_toma_subida_min": {
-     "n": 49,
+     "n": 58,
      "min": -10.6,
-     "p10": -9.1,
-     "mediana": -3.0,
-     "p90": 3.2,
+     "p10": -9.2,
+     "mediana": -3.15,
+     "p90": 2.8,
      "max": 3.7
     }
    },
    "Superior Saumet": {
-    "cambios": 76,
+    "cambios": 90,
     "intervalo_min": {
-     "n": 75,
+     "n": 89,
      "min": 15.0,
      "p10": 15.0,
      "mediana": 30.0,
      "p90": 30.0,
-     "max": 30.0
+     "max": 45.0
     },
     "retraso_toma_subida_min": {
-     "n": 76,
+     "n": 90,
      "min": 0.6,
      "p10": 2.0,
-     "mediana": 7.300000000000001,
+     "mediana": 7.0,
      "p90": 13.4,
      "max": 15.5
     }
    },
    "Saumet 2": {
-    "cambios": 41,
+    "cambios": 49,
     "intervalo_min": {
-     "n": 40,
+     "n": 48,
      "min": 30.0,
-     "p10": 44.9,
+     "p10": 30.0,
      "mediana": 45.0,
      "p90": 45.0,
      "max": 45.0
     },
     "retraso_toma_subida_min": {
-     "n": 41,
+     "n": 49,
      "min": 0.9,
-     "p10": 2.3,
-     "mediana": 8.0,
-     "p90": 14.0,
+     "p10": 1.9,
+     "mediana": 7.5,
+     "p90": 14.4,
      "max": 15.4
     }
    },
    "Superior TSD Mirador": {
-    "cambios": 100,
+    "cambios": 119,
     "intervalo_min": {
-     "n": 99,
+     "n": 118,
      "min": 14.9,
      "p10": 15.0,
      "mediana": 15.0,
@@ -210,18 +210,18 @@
      "max": 45.0
     },
     "retraso_toma_subida_min": {
-     "n": 100,
+     "n": 119,
      "min": 11.1,
-     "p10": 13.1,
-     "mediana": 18.75,
+     "p10": 12.6,
+     "mediana": 18.6,
      "p90": 25.4,
      "max": 30.4
     }
    },
    "Baqueira 1500": {
-    "cambios": 55,
+    "cambios": 66,
     "intervalo_min": {
-     "n": 54,
+     "n": 65,
      "min": 15.0,
      "p10": 30.0,
      "mediana": 30.0,
@@ -229,18 +229,18 @@
      "max": 45.0
     },
     "retraso_toma_subida_min": {
-     "n": 55,
+     "n": 66,
      "min": 0.3,
-     "p10": 0.9,
-     "mediana": 7.5,
-     "p90": 13.1,
+     "p10": 1.7,
+     "mediana": 7.6,
+     "p90": 13.5,
      "max": 25.9
     }
    },
    "Superior TSD Jorge Jordana": {
-    "cambios": 49,
+    "cambios": 58,
     "intervalo_min": {
-     "n": 48,
+     "n": 57,
      "min": 30.0,
      "p10": 30.0,
      "mediana": 30.0,
@@ -248,18 +248,18 @@
      "max": 45.1
     },
     "retraso_toma_subida_min": {
-     "n": 49,
+     "n": 58,
      "min": 0.5,
-     "p10": 1.9,
+     "p10": 1.8,
      "mediana": 7.7,
-     "p90": 13.6,
+     "p90": 14.3,
      "max": 15.5
     }
    },
    "Baqueira 1800": {
-    "cambios": 49,
+    "cambios": 59,
     "intervalo_min": {
-     "n": 48,
+     "n": 58,
      "min": 15.0,
      "p10": 30.0,
      "mediana": 30.0,
@@ -267,18 +267,18 @@
      "max": 45.0
     },
     "retraso_toma_subida_min": {
-     "n": 49,
+     "n": 59,
      "min": 4.6,
-     "p10": 5.3,
-     "mediana": 11.2,
+     "p10": 5.4,
+     "mediana": 11.8,
      "p90": 17.8,
      "max": 34.5
     }
    },
    "Bonaigua 2070": {
-    "cambios": 117,
+    "cambios": 140,
     "intervalo_min": {
-     "n": 116,
+     "n": 139,
      "min": 14.9,
      "p10": 15.0,
      "mediana": 15.0,
@@ -286,18 +286,18 @@
      "max": 15.1
     },
     "retraso_toma_subida_min": {
-     "n": 117,
+     "n": 140,
      "min": 0.3,
-     "p10": 0.7,
+     "p10": 0.8,
      "mediana": 2.1,
-     "p90": 4.8,
+     "p90": 4.9,
      "max": 5.5
     }
    },
    "Superior TSD Teso dera Mina": {
-    "cambios": 46,
+    "cambios": 56,
     "intervalo_min": {
-     "n": 45,
+     "n": 55,
      "min": 30.0,
      "p10": 30.0,
      "mediana": 45.0,
@@ -305,8 +305,8 @@
      "max": 45.0
     },
     "retraso_toma_subida_min": {
-     "n": 46,
-     "min": 0.6,
+     "n": 56,
+     "min": 0.5,
      "p10": 1.6,
      "mediana": 8.05,
      "p90": 14.1,
@@ -314,9 +314,9 @@
     }
    },
    "TS Cap del Port": {
-    "cambios": 117,
+    "cambios": 140,
     "intervalo_min": {
-     "n": 116,
+     "n": 139,
      "min": 14.9,
      "p10": 15.0,
      "mediana": 15.0,
@@ -324,7 +324,7 @@
      "max": 15.1
     },
     "retraso_toma_subida_min": {
-     "n": 117,
+     "n": 140,
      "min": 0.5,
      "p10": 1.1,
      "mediana": 4.0,
@@ -333,18 +333,18 @@
     }
    },
    "Bonaigua 2000": {
-    "cambios": 117,
+    "cambios": 140,
     "intervalo_min": {
-     "n": 116,
-     "min": 15.0,
+     "n": 139,
+     "min": 14.9,
      "p10": 15.0,
      "mediana": 15.0,
      "p90": 15.0,
      "max": 15.1
     },
     "retraso_toma_subida_min": {
-     "n": 117,
-     "min": 0.6,
+     "n": 140,
+     "min": 0.5,
      "p10": 1.2,
      "mediana": 4.0,
      "p90": 7.0,
@@ -387,9 +387,9 @@
    }
   },
   "El Bosque": {
-   "tomas": 132,
+   "tomas": 149,
    "intervalo_min": {
-    "n": 131,
+    "n": 148,
     "min": 10.0,
     "p10": 10.0,
     "mediana": 10.0,
@@ -397,7 +397,7 @@
     "max": 20.0
    },
    "toma_a_visto_min": {
-    "n": 132,
+    "n": 149,
     "min": 0.6,
     "p10": 0.6,
     "mediana": 2.4,
@@ -423,12 +423,12 @@
     "15": 12,
     "16": 12,
     "17": 8,
-    "18": 4,
-    "19": 3,
-    "20": 3,
-    "21": 3,
-    "22": 3,
-    "23": 3
+    "18": 6,
+    "19": 6,
+    "20": 6,
+    "21": 6,
+    "22": 6,
+    "23": 6
    }
   },
   "Teso dera Mina": {
